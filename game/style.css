@@ -1,0 +1,27 @@
+/* Floodlight Derby page shell: the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: #07131f;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: grid; place-items: center;
+  background:
+    radial-gradient(1100px 520px at 50% -10%, #1d4a63 0%, #0b2233 55%, #07131f 100%);
+  padding: 10px;
+}
+#pitch {
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 3px #12303f, 0 0 90px rgba(120,200,255,.18);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback {
+  position: absolute; left: -9999px; top: auto;
+  width: 1px; height: 1px; overflow: hidden;
+}
